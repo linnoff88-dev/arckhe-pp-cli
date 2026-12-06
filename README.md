@@ -60,7 +60,7 @@ python3 -m http.server 8000
 - Site Printing Press: https://printingpress.dev
 - Repo factory: https://github.com/mvanhorn/cli-printing-press
 - Biblioteca de CLIs: https://github.com/mvanhorn/printing-press-library
-- ARCKHÉ AI: https://linnoff88-dev.github.io/arckhe-pp-cli
+- ARCKHÉ AI: https://linnoff88-dev.github.io/arckhe-pp-cli/
 
 ## 📝 Licença
 
